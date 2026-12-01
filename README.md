@@ -41,4 +41,6 @@ npm run preview    # preview the production build
 
 ## Deploy
 
-Pushing to `main` auto-deploys via Vercel. The custom domain is `ghostpayload.tech`.
+The repository's default branch is `master`. The existing Vercel production deployment was built from `master`; confirm the production branch in Vercel before relying on automatic deployments.
+
+The intended production domain is `ghostpayload.tech`, with `www.ghostpayload.tech` redirecting to it. DNS is managed separately in Hostinger. Verify the custom domain configuration and HTTPS in Vercel after DNS changes.
